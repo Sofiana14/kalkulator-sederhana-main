@@ -1,7 +1,7 @@
 import tkinter as tk
 import math
 
-# --- 1. PENGATURAN TEMA WARNA IOS DARK MODE ---
+# --- 1. PENGATURAN TEMA WARNA TAMPILAN ---
 BG_UTAMA = "#000000"        # Hitam Penuh
 BTN_DARK_GREY = "#333333"   # Tombol Angka (Abu-abu gelap)
 BTN_LIGHT_GREY = "#666666"  # Tombol Fungsi (AC, +/-, %)
